@@ -29,7 +29,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@400;600&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 
 <script type="application/ld+json">
@@ -118,6 +118,19 @@
 .isa-verse p strong{color:var(--color-gold);font-size:.85em;margin-right:2px}
 .isa-verse .isa-verse-label{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--color-gold);margin-bottom:10px}
 .isa-verse .isa-cite{margin:12px 0 0;text-align:right;color:var(--color-gold-light);font-weight:600;font-size:.92rem}
+.isa-ar{margin:12px 0 0}
+.isa-ar summary{cursor:pointer;list-style:none;display:inline-block;color:var(--color-gold);font-size:.88rem;font-weight:600;letter-spacing:.02em;padding:4px 0}
+.isa-ar summary::-webkit-details-marker{display:none}
+.isa-ar summary::before{content:"\25B8\00a0"}
+.isa-ar[open] summary::before{content:"\25BE\00a0"}
+.isa-ar summary .ar{font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:1.05rem}
+.isa-ar-text{margin-top:8px;padding:12px 18px;border-right:3px solid var(--color-gold);background:rgba(201,162,74,.06);border-radius:4px;font-family:"Amiri","Noto Naskh Arabic","Traditional Arabic",serif;font-size:1.3rem;line-height:2.1;color:var(--color-cream)}
+.isa-ar-text p{margin:0 0 4px}
+.isa-ar-text .n{color:var(--color-gold);font-size:.85em}
+.isa-ar-cite{margin-top:8px!important;font-size:1rem;color:var(--color-gold-light)}
+.isa-ar-more{font-size:1rem}
+.isa-ar-more a,.isa-ar-more-en a{color:var(--color-gold-light)}
+.isa-ar-more-en{font-family:var(--font-body,inherit);font-size:.85rem!important;text-align:left;margin-top:2px!important}
 .isa-quran{margin:18px 0 26px;padding:20px 24px;border:1px dashed var(--color-border);border-radius:6px;background:var(--color-bg-alt)}
 .isa-quran-label{margin:0 0 10px;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--color-gold)}
 .isa-quran-label span{text-transform:none;letter-spacing:0;opacity:.8}
@@ -234,6 +247,16 @@
 <p><strong>34</strong> <em>Mary said to the angel, “How can this be, since I am a virgin?”</em></p>
 <p><strong>35</strong> <em>The angel answered and said to her, “The Holy Spirit will come upon you, and the power of the Most High will overshadow you; and for that reason the holy Child shall be called the Son of God.</em></p>
 <p class="isa-cite">— Luke 1:31–35 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p><span class="n">٣١</span> وَهَا أَنْتِ سَتَحْبَلِينَ وَتَلِدِينَ ٱبْنًا وَتُسَمِّينَهُ يَسُوعَ.</p>
+<p><span class="n">٣٢</span> هَذَا يَكُونُ عَظِيمًا، وَٱبْنَ ٱلْعَلِيِّ يُدْعَى، وَيُعْطِيهِ ٱلرَّبُّ ٱلْإِلَهُ كُرْسِيَّ دَاوُدَ أَبِيهِ،</p>
+<p><span class="n">٣٣</span> وَيَمْلِكُ عَلَى بَيْتِ يَعْقُوبَ إِلَى ٱلْأَبَدِ، وَلَا يَكُونُ لِمُلْكِهِ نِهَايَةٌ».</p>
+<p><span class="n">٣٤</span> فَقَالَتْ مَرْيَمُ لِلْمَلَاكِ: «كَيْفَ يَكُونُ هَذَا وَأَنَا لَسْتُ أَعْرِفُ رَجُلًا؟».</p>
+<p><span class="n">٣٥</span> فَأَجَابَ ٱلْمَلَاكُ وَقَالَ لَها: «اَلرُّوحُ ٱلْقُدُسُ يَحِلُّ عَلَيْكِ، وَقُوَّةُ ٱلْعَلِيِّ تُظَلِّلُكِ، فَلِذَلِكَ أَيْضًا ٱلْقُدُّوسُ ٱلْمَوْلُودُ مِنْكِ يُدْعَى ٱبْنَ ٱللهِ.</p>
+<p class="isa-ar-cite">— لوقا ١: ٣١–٣٥ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <div class="isa-think"><span class="isa-think-label">Think about it</span><p>No other prophet is called “the Messiah.” No other prophet is called “a Word from God.” No other prophet was born of a virgin. Why is Isa different from all the others?</p></div>
 <p>The answer is found in the books of the prophets that came before him. God told them what the Messiah would be like.</p>
@@ -248,12 +271,24 @@
 <p><em>His goings forth are from long ago,</em></p>
 <p><em>From the days of eternity.”</em></p>
 <p class="isa-cite">— Micah 5:2 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>«أَمَّا أَنْتِ يَا بَيْتَ لَحْمِ أَفْرَاتَةَ، وَأَنْتِ صَغِيرَةٌ أَنْ تَكُونِي بَيْنَ أُلُوفِ يَهُوذَا، فَمِنْكِ يَخْرُجُ لِي ٱلَّذِي يَكُونُ مُتَسَلِّطًا عَلَى إِسْرَائِيلَ، وَمَخَارِجُهُ مُنْذُ ٱلْقَدِيمِ، مُنْذُ أَيَّامِ ٱلْأَزَلِ».</p>
+<p class="isa-ar-cite">— ميخا ٥: ٢ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <p>Notice the last line. This King comes from a small town, yet he existed <strong>“from the days of eternity.”</strong></p>
 <h3>He would come before the Temple was destroyed</h3>
 <div class="verse-block isa-verse">
 <p><em>Then after the sixty-two weeks the Messiah will be cut off and have nothing, and the people of the prince who is to come will destroy the city and the sanctuary. And its end will come with a flood; even to the end there will be war; desolations are determined.</em></p>
 <p class="isa-cite">— Daniel 9:26 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>وَبَعْدَ ٱثْنَيْنِ وَسِتِّينَ أُسْبُوعًا يُقْطَعُ ٱلْمَسِيحُ وَلَيْسَ لَهُ، وَشَعْبُ رَئِيسٍ آتٍ يُخْرِبُ ٱلْمَدِينَةَ وَٱلْقُدْسَ، وَٱنْتِهَاؤُهُ بِغَمَارَةٍ، وَإِلَى ٱلنِّهَايَةِ حَرْبٌ وَخِرَبٌ قُضِيَ بِهَا.</p>
+<p class="isa-ar-cite">— دانيال ٩: ٢٦ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <p>The Messiah would be “cut off” (killed), and <strong>after that</strong> the city of Jerusalem and its Temple would be destroyed. The Romans destroyed the Temple in the year 70. So the Messiah had to come before then. Isa came, and was put to death, about forty years before the Temple fell.</p>
 <h3>He would suffer and die for the sins of others</h3>
@@ -267,12 +302,25 @@
 <p><em>But the Lord has caused the iniquity of us all</em></p>
 <p><em>To fall on Him.</em></p>
 <p class="isa-cite">— Isaiah 53:5–6 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p><span class="n">٥</span> وَهُوَ مَجْرُوحٌ لِأَجْلِ مَعَاصِينَا، مَسْحُوقٌ لِأَجْلِ آثَامِنَا. تَأْدِيبُ سَلَامِنَا عَلَيْهِ، وَبِحُبُرِهِ شُفِينَا.</p>
+<p><span class="n">٦</span> كُلُّنَا كَغَنَمٍ ضَلَلْنَا. مِلْنَا كُلُّ وَاحِدٍ إِلَى طَرِيقِهِ، وَٱلرَّبُّ وَضَعَ عَلَيْهِ إِثْمَ جَمِيعِنَا.</p>
+<p class="isa-ar-cite">— إشعياء ٥٣: ٥–٦ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <h3>He would not stay dead</h3>
 <div class="verse-block isa-verse">
 <p><em>For You will not abandon my soul to Sheol;</em></p>
 <p><em>Nor will You allow Your Holy One to undergo decay.</em></p>
 <p class="isa-cite">— Psalm 16:10 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>لِأَنَّكَ لَنْ تَتْرُكَ نَفْسِي فِي ٱلْهَاوِيَةِ. لَنْ تَدَعَ تَقِيَّكَ يَرَى فَسَادًا.</p>
+<p class="isa-ar-cite">— المزامير ١٦: ١٠ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <h3>He would be more than a man</h3>
 <div class="verse-block isa-verse">
@@ -281,6 +329,12 @@
 <p><em>And His name will be called Wonderful Counselor, Mighty God,</em></p>
 <p><em>Eternal Father, Prince of Peace.</em></p>
 <p class="isa-cite">— Isaiah 9:6 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>لِأَنَّهُ يُولَدُ لَنَا وَلَدٌ وَنُعْطَى ٱبْنًا، وَتَكُونُ ٱلرِّيَاسَةُ عَلَى كَتِفِهِ، وَيُدْعَى ٱسْمُهُ عَجِيبًا، مُشِيرًا، إِلَهًا قَدِيرًا، أَبًا أَبَدِيًّا، رَئِيسَ ٱلسَّلَامِ.</p>
+<p class="isa-ar-cite">— إشعياء ٩: ٦ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <h3>He would bring God’s salvation to all nations</h3>
 <div class="verse-block isa-verse">
@@ -289,6 +343,12 @@
 <p><em>I will also make You a light of the nations</em></p>
 <p><em>So that My salvation may reach to the end of the earth.”</em></p>
 <p class="isa-cite">— Isaiah 49:6 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>فَقَالَ: «قَلِيلٌ أَنْ تَكُونَ لِي عَبْدًا لِإِقَامَةِ أَسْبَاطِ يَعْقُوبَ، وَرَدِّ مَحْفُوظِي إِسْرَائِيلَ. فَقَدْ جَعَلْتُكَ نُورًا لِلْأُمَمِ لِتَكُونَ خَلَاصِي إِلَى أَقْصَى ٱلْأَرْضِ».</p>
+<p class="isa-ar-cite">— إشعياء ٤٩: ٦ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <div class="isa-think"><span class="isa-think-label">Think about it</span><p>Born in Bethlehem. Came before the Temple fell. Pierced for the sins of others. Not left in the grave. Called “Mighty God.” A light to every nation. Who in history fits this description?</p></div>
 <h2 id="injil"><span class="isa-num">3</span>Can We Trust the Injil?</h2>
@@ -304,6 +364,12 @@
 <div class="verse-block isa-verse">
 <p><em>Heaven and earth will pass away, but My words will not pass away.</em></p>
 <p class="isa-cite">— Matthew 24:35 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>اَلسَّمَاءُ وَٱلْأَرْضُ تَزُولَانِ وَلَكِنَّ كَلَامِي لَا يَزُولُ.</p>
+<p class="isa-ar-cite">— متى ٢٤: ٣٥ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <div class="isa-think"><span class="isa-think-label">Think about it</span><p>If God protects His words, would He allow His Injil to be lost?</p></div>
 <h2 id="crucified"><span class="isa-num">4</span>Was Isa Really Crucified?</h2>
@@ -313,11 +379,25 @@
 <p><strong>32</strong> <em>For He will be handed over to the Gentiles, and will be mocked and mistreated and spit upon,</em></p>
 <p><strong>33</strong> <em>and after they have scourged Him, they will kill Him; and the third day He will rise again.”</em></p>
 <p class="isa-cite">— Luke 18:31–33 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p><span class="n">٣١</span> وَأَخَذَ ٱلِٱثْنَيْ عَشَرَ وَقَالَ لَهُمْ: «هَا نَحْنُ صَاعِدُونَ إِلَى أُورُشَلِيمَ، وَسَيَتِمُّ كُلُّ مَا هُوَ مَكْتُوبٌ بِٱلْأَنْبِيَاءِ عَنِ ٱبْنِ ٱلْإِنْسَانِ،</p>
+<p><span class="n">٣٢</span> لِأَنَّهُ يُسَلَّمُ إِلَى ٱلْأُمَمِ، وَيُسْتَهْزَأُ بِهِ، وَيُشْتَمُ وَيُتْفَلُ عَلَيْهِ،</p>
+<p><span class="n">٣٣</span> وَيَجْلِدُونَهُ، وَيَقْتُلُونَهُ، وَفِي ٱلْيَوْمِ ٱلثَّالِثِ يَقُومُ».</p>
+<p class="isa-ar-cite">— لوقا ١٨: ٣١–٣٣ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <p>The prophets wrote about it hundreds of years before it happened:</p>
 <div class="verse-block isa-verse">
 <p><em>“I will pour out on the house of David and on the inhabitants of Jerusalem, the Spirit of grace and of supplication, so that they will look on Me whom they have pierced; and they will mourn for Him, as one mourns for an only son, and they will weep bitterly over Him like the bitter weeping over a firstborn.</em></p>
 <p class="isa-cite">— Zechariah 12:10 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>«وَأُفِيضُ عَلَى بَيْتِ دَاوُدَ وَعَلَى سُكَّانِ أُورُشَلِيمَ رُوحَ ٱلنِّعْمَةِ وَٱلتَّضَرُّعَاتِ، فَيَنْظُرُونَ إِلَيَّ، ٱلَّذِي طَعَنُوهُ، وَيَنُوحُونَ عَلَيْهِ كَنَائِحٍ عَلَى وَحِيدٍ لَهُ، وَيَكُونُونَ فِي مَرَارَةٍ عَلَيْهِ كَمَنْ هُوَ فِي مَرَارَةٍ عَلَى بِكْرِهِ.</p>
+<p class="isa-ar-cite">— زكريا ١٢: ١٠ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <div class="verse-block isa-verse">
 <p><strong>16</strong> <em>For dogs have surrounded me;</em></p>
@@ -328,6 +408,14 @@
 <p><strong>18</strong> <em>They divide my garments among them,</em></p>
 <p><em>And for my clothing they cast lots.</em></p>
 <p class="isa-cite">— Psalm 22:16–18 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p><span class="n">١٦</span> لِأَنَّهُ قَدْ أَحَاطَتْ بِي كِلَابٌ. جَمَاعَةٌ مِنَ ٱلْأَشْرَارِ ٱكْتَنَفَتْنِي. ثَقَبُوا يَدَيَّ وَرِجْلَيَّ.</p>
+<p><span class="n">١٧</span> أُحْصِي كُلَّ عِظَامِي، وَهُمْ يَنْظُرُونَ وَيَتَفَرَّسُونَ فِيَّ.</p>
+<p><span class="n">١٨</span> يَقْسِمُونَ ثِيَابِي بَيْنَهُمْ، وَعَلَى لِبَاسِي يَقْتَرِعُونَ.</p>
+<p class="isa-ar-cite">— المزامير ٢٢: ١٦–١٨ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <p>Many people saw Isa die, and many saw him alive again. His followers wrote it down while those witnesses were still living:</p>
 <div class="verse-block isa-verse">
@@ -336,6 +424,15 @@
 <p><strong>5</strong> <em>and that He appeared to Cephas, then to the twelve.</em></p>
 <p><strong>6</strong> <em>After that He appeared to more than five hundred brethren at one time, most of whom remain until now, but some have fallen asleep;</em></p>
 <p class="isa-cite">— 1 Corinthians 15:3–6 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p><span class="n">٣</span> فَإِنَّنِي سَلَّمْتُ إِلَيْكُمْ فِي ٱلْأَوَّلِ مَا قَبِلْتُهُ أَنَا أَيْضًا: أَنَّ ٱلْمَسِيحَ مَاتَ مِنْ أَجْلِ خَطَايَانَا حَسَبَ ٱلْكُتُبِ،</p>
+<p><span class="n">٤</span> وَأَنَّهُ دُفِنَ، وَأَنَّهُ قَامَ فِي ٱلْيَوْمِ ٱلثَّالِثِ حَسَبَ ٱلْكُتُبِ،</p>
+<p><span class="n">٥</span> وَأَنَّهُ ظَهَرَ لِصَفَا ثُمَّ لِلِٱثْنَيْ عَشَرَ.</p>
+<p><span class="n">٦</span> وَبَعْدَ ذَلِكَ ظَهَرَ دَفْعَةً وَاحِدَةً لِأَكْثَرَ مِنْ خَمْسِمِئَةِ أَخٍ، أَكْثَرُهُمْ بَاقٍ إِلَى ٱلْآنَ. وَلَكِنَّ بَعْضَهُمْ قَدْ رَقَدُوا.</p>
+<p class="isa-ar-cite">— كورنثوس الأولى ١٥: ٣–٦ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <p>Even historians who were not Christians wrote that Isa was put to death. The Roman historian Tacitus (about the year 116) wrote that Christ was executed by Pontius Pilate when Tiberius was emperor. The Jewish historian Josephus also writes that Pilate condemned him to the cross; scholars debate some words in that passage, but most accept this part.</p>
 <div class="isa-quran"><p class="isa-quran-label">What the Qur&rsquo;an says <span>(in summary)</span></p><ul>
@@ -349,28 +446,62 @@
 <div class="verse-block isa-verse">
 <p><em>Jesus answered, “The foremost is, ‘Hear, O Israel! The Lord our God is one Lord;</em></p>
 <p class="isa-cite">— Mark 12:29 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>فَأَجَابَهُ يَسُوعُ: «إِنَّ أَوَّلَ كُلِّ ٱلْوَصَايَا هِيَ: ٱسْمَعْ يَا إِسْرَائِيلُ. ٱلرَّبُّ إِلَهُنَا رَبٌّ وَاحِدٌ.</p>
+<p class="isa-ar-cite">— مرقس ١٢: ٢٩ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <h3>So what does “Son of God” mean?</h3>
 <p><strong>First, it is a royal title for the Messiah.</strong> God promised King Dawud that his descendant would be God’s Son:</p>
 <div class="verse-block isa-verse">
 <p><em>I will be a father to him and he will be a son to Me; when he commits iniquity, I will correct him with the rod of men and the strokes of the sons of men,</em></p>
 <p class="isa-cite">— 2 Samuel 7:14 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>أَنَا أَكُونُ لَهُ أَبًا وَهُوَ يَكُونُ لِيَ ٱبْنًا. إِنْ تَعَوَّجَ أُؤَدِّبْهُ بِقَضِيبِ ٱلنَّاسِ وَبِضَرَبَاتِ بَنِي آدَمَ.</p>
+<p class="isa-ar-cite">— صموئيل الثاني ٧: ١٤ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <div class="verse-block isa-verse">
 <p><em>“I will surely tell of the decree of the Lord:</em></p>
 <p><em>He said to Me, ‘You are My Son,</em></p>
 <p><em>Today I have begotten You.</em></p>
 <p class="isa-cite">— Psalm 2:7 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>إِنِّي أُخْبِرُ مِنْ جِهَةِ قَضَاءِ ٱلرَّبِّ: قَالَ لِي: «أَنْتَ ٱبْنِي، أَنَا ٱلْيَوْمَ وَلَدْتُكَ.</p>
+<p class="isa-ar-cite">— المزامير ٢: ٧ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <p><strong>Second, it explains his birth.</strong> The angel told Maryam why her child would be called the Son of God: not because of a husband, but because <strong>the Holy Spirit</strong> would come upon her (Luke 1:35, in section 1).</p>
 <p><strong>Third, it shows that he came from God.</strong> The Qur’an calls Isa “a Word from God.” The Injil says the same, and tells us more about this Word:</p>
 <div class="verse-block isa-verse">
 <p><em>In the beginning was the Word, and the Word was with God, and the Word was God.</em></p>
 <p class="isa-cite">— John 1:1 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>فِي ٱلْبَدْءِ كَانَ ٱلْكَلِمَةُ، وَٱلْكَلِمَةُ كَانَ عِنْدَ ٱللهِ، وَكَانَ ٱلْكَلِمَةُ ٱللهَ.</p>
+<p class="isa-ar-cite">— يوحنا ١: ١ (ترجمة فان دايك)</p>
+<p class="isa-ar-more"><a href="injil-yuhanna/#c1">اقرأ الأصحاح كاملًا</a></p>
+<p class="isa-ar-more-en" lang="en" dir="ltr"><a href="injil-yuhanna/#c1">Read the whole chapter in Arabic &rarr;</a></p>
+</div>
+</details>
 </div>
 <div class="verse-block isa-verse">
 <p><em>And the Word became flesh, and dwelt among us, and we saw His glory, glory as of the only begotten from the Father, full of grace and truth.</em></p>
 <p class="isa-cite">— John 1:14 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>وَٱلْكَلِمَةُ صَارَ جَسَدًا وَحَلَّ بَيْنَنَا، وَرَأَيْنَا مَجْدَهُ، مَجْدًا كَمَا لِوَحِيدٍ مِنَ ٱلْآبِ، مَمْلُوءًا نِعْمَةً وَحَقًّا.</p>
+<p class="isa-ar-cite">— يوحنا ١: ١٤ (ترجمة فان دايك)</p>
+<p class="isa-ar-more"><a href="injil-yuhanna/#c1">اقرأ الأصحاح كاملًا</a></p>
+<p class="isa-ar-more-en" lang="en" dir="ltr"><a href="injil-yuhanna/#c1">Read the whole chapter in Arabic &rarr;</a></p>
+</div>
+</details>
 </div>
 <p>A person’s word comes from inside him and shows who he is. Isa is God’s Word made flesh. He shows us who God is. That is why he could say, “Before Abraham was born, I am” (John 8:58).</p>
 <div class="isa-think"><span class="isa-think-label">Think about it</span><p>If Isa is truly the Word of God, should we not listen to everything he says?</p></div>
@@ -383,27 +514,65 @@
 <p><strong>13</strong> <em>Then Abraham raised his eyes and looked, and behold, behind him a ram caught in the thicket by his horns; and Abraham went and took the ram and offered him up for a burnt offering in the place of his son.</em></p>
 <p><strong>14</strong> <em>Abraham called the name of that place The Lord Will Provide, as it is said to this day, “In the mount of the Lord it will be provided.”</em></p>
 <p class="isa-cite">— Genesis 22:13–14 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p><span class="n">١٣</span> فَرَفَعَ إِبْرَاهِيمُ عَيْنَيْهِ وَنَظَرَ وَإِذَا كَبْشٌ وَرَاءَهُ مُمْسَكًا فِي ٱلْغَابَةِ بِقَرْنَيْهِ، فَذَهَبَ إِبْرَاهِيمُ وَأَخَذَ ٱلْكَبْشَ وَأَصْعَدَهُ مُحْرَقَةً عِوَضًا عَنِ ٱبْنِهِ.</p>
+<p><span class="n">١٤</span> فَدَعَا إِبْرَاهِيمُ ٱسْمَ ذَلِكَ ٱلْمَوْضِعِ «يَهْوَهْ يِرْأَهْ». حَتَّى إِنَّهُ يُقَالُ ٱلْيَوْمَ: «فِي جَبَلِ ٱلرَّبِّ يُرَى».</p>
+<p class="isa-ar-cite">— التكوين ٢٢: ١٣–١٤ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <p>That ram pointed to something greater. When Isa came, the prophet Yahya (John) saw him and said:</p>
 <div class="verse-block isa-verse">
 <p><em>The next day he saw Jesus coming to him and said, “Behold, the Lamb of God who takes away the sin of the world!</em></p>
 <p class="isa-cite">— John 1:29 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>وَفِي ٱلْغَدِ نَظَرَ يُوحَنَّا يَسُوعَ مُقْبِلًا إِلَيْهِ، فَقَالَ: «هُوَذَا حَمَلُ ٱللهِ ٱلَّذِي يَرْفَعُ خَطِيَّةَ ٱلْعَالَمِ!</p>
+<p class="isa-ar-cite">— يوحنا ١: ٢٩ (ترجمة فان دايك)</p>
+<p class="isa-ar-more"><a href="injil-yuhanna/#c1">اقرأ الأصحاح كاملًا</a></p>
+<p class="isa-ar-more-en" lang="en" dir="ltr"><a href="injil-yuhanna/#c1">Read the whole chapter in Arabic &rarr;</a></p>
+</div>
+</details>
 </div>
 <p>Isa is the great sacrifice that God Himself provided. He died in our place, for our sins, and God raised him from the dead. Now he offers a free gift.</p>
 <h3>Isa’s promise</h3>
 <div class="verse-block isa-verse">
 <p><em>“Truly, truly, I say to you, he who hears My word, and believes Him who sent Me, has eternal life, and does not come into judgment, but has passed out of death into life.</em></p>
 <p class="isa-cite">— John 5:24 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>«اَلْحَقَّ ٱلْحَقَّ أَقُولُ لَكُمْ: إِنَّ مَنْ يَسْمَعُ كَلَامِي وَيُؤْمِنُ بِالَّذِي أَرْسَلَنِي فَلَهُ حَيَاةٌ أَبَدِيَّةٌ، وَلَا يَأْتِي إِلَى دَيْنُونَةٍ، بَلْ قَدِ ٱنْتَقَلَ مِنَ ٱلْمَوْتِ إِلَى ٱلْحَيَاةِ.</p>
+<p class="isa-ar-cite">— يوحنا ٥: ٢٤ (ترجمة فان دايك)</p>
+<p class="isa-ar-more"><a href="injil-yuhanna/#c5">اقرأ الأصحاح كاملًا</a></p>
+<p class="isa-ar-more-en" lang="en" dir="ltr"><a href="injil-yuhanna/#c5">Read the whole chapter in Arabic &rarr;</a></p>
+</div>
+</details>
 </div>
 <div class="verse-block isa-verse">
 <p><em>Truly, truly, I say to you, he who believes has eternal life.</em></p>
 <p class="isa-cite">— John 6:47 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>اَلْحَقَّ ٱلْحَقَّ أَقُولُ لَكُمْ: مَنْ يُؤْمِنُ بِي فَلَهُ حَيَاةٌ أَبَدِيَّةٌ.</p>
+<p class="isa-ar-cite">— يوحنا ٦: ٤٧ (ترجمة فان دايك)</p>
+<p class="isa-ar-more"><a href="injil-yuhanna/#c6">اقرأ الأصحاح كاملًا</a></p>
+<p class="isa-ar-more-en" lang="en" dir="ltr"><a href="injil-yuhanna/#c6">Read the whole chapter in Arabic &rarr;</a></p>
+</div>
+</details>
 </div>
 <p>Isa does not say, “Whoever does enough good deeds.” He says, “He who believes <strong>has</strong> eternal life.” Not “will have, if he is good enough,” but <strong>has</strong>, now. It is a gift:</p>
 <div class="verse-block isa-verse">
 <p><strong>8</strong> <em>For by grace you have been saved through faith; and that not of yourselves, it is the gift of God;</em></p>
 <p><strong>9</strong> <em>not as a result of works, so that no one may boast.</em></p>
 <p class="isa-cite">— Ephesians 2:8–9 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p><span class="n">٨</span> لِأَنَّكُمْ بِٱلنِّعْمَةِ مُخَلَّصُونَ، بِٱلْإِيمَانِ، وَذَلِكَ لَيْسَ مِنْكُمْ. هُوَ عَطِيَّةُ ٱللهِ.</p>
+<p><span class="n">٩</span> لَيْسَ مِنْ أَعْمَالٍ كَيْلَا يَفْتَخِرَ أَحَدٌ.</p>
+<p class="isa-ar-cite">— أفسس ٢: ٨–٩ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <h3>Look and live</h3>
 <p>Long ago, when the people of Israel were dying from snakebites in the desert, God told Musa (Moses) to lift up a bronze snake on a pole. Anyone who <strong>looked</strong> at it lived. Isa said:</p>
@@ -411,6 +580,15 @@
 <p><strong>14</strong> <em>As Moses lifted up the serpent in the wilderness, even so must the Son of Man be lifted up;</em></p>
 <p><strong>15</strong> <em>so that whoever believes will in Him have eternal life.</em></p>
 <p class="isa-cite">— John 3:14–15 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p><span class="n">١٤</span> «وَكَمَا رَفَعَ مُوسَى ٱلْحَيَّةَ فِي ٱلْبَرِّيَّةِ هَكَذَا يَنْبَغِي أَنْ يُرْفَعَ ٱبْنُ ٱلْإِنْسَانِ،</p>
+<p><span class="n">١٥</span> لِكَيْ لَا يَهْلِكَ كُلُّ مَنْ يُؤْمِنُ بِهِ بَلْ تَكُونُ لَهُ ٱلْحَيَاةُ ٱلْأَبَدِيَّةُ.</p>
+<p class="isa-ar-cite">— يوحنا ٣: ١٤–١٥ (ترجمة فان دايك)</p>
+<p class="isa-ar-more"><a href="injil-yuhanna/#c3">اقرأ الأصحاح كاملًا</a></p>
+<p class="isa-ar-more-en" lang="en" dir="ltr"><a href="injil-yuhanna/#c3">Read the whole chapter in Arabic &rarr;</a></p>
+</div>
+</details>
 </div>
 <h3>Do you believe this?</h3>
 <p>A woman named Martha was weeping because her brother had died. Isa said to her:</p>
@@ -419,22 +597,46 @@
 <p><strong>26</strong> <em>and everyone who lives and believes in Me will never die. Do you believe this?”</em></p>
 <p><strong>27</strong> <em>She said to Him, “Yes, Lord; I have believed that You are the Christ, the Son of God, even He who comes into the world.”</em></p>
 <p class="isa-cite">— John 11:25–27 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p><span class="n">٢٥</span> قَالَ لَهَا يَسُوعُ: «أَنَا هُوَ ٱلْقِيَامَةُ وَٱلْحَيَاةُ. مَنْ آمَنَ بِي وَلَوْ مَاتَ فَسَيَحْيَا،</p>
+<p><span class="n">٢٦</span> وَكُلُّ مَنْ كَانَ حَيًّا وَآمَنَ بِي فَلَنْ يَمُوتَ إِلَى ٱلْأَبَدِ. أَتُؤْمِنِينَ بِهَذَا؟».</p>
+<p><span class="n">٢٧</span> قَالَتْ لَهُ: «نَعَمْ يَا سَيِّدُ. أَنَا قَدْ آمَنْتُ أَنَّكَ أَنْتَ ٱلْمَسِيحُ ٱبْنُ ٱللهِ، ٱلْآتِي إِلَى ٱلْعَالَمِ».</p>
+<p class="isa-ar-cite">— يوحنا ١١: ٢٥–٢٧ (ترجمة فان دايك)</p>
+<p class="isa-ar-more"><a href="injil-yuhanna/#c11">اقرأ الأصحاح كاملًا</a></p>
+<p class="isa-ar-more-en" lang="en" dir="ltr"><a href="injil-yuhanna/#c11">Read the whole chapter in Arabic &rarr;</a></p>
+</div>
+</details>
 </div>
 <div class="isa-response">
 <p class="isa-response-q">Isa asks you the same question: “Do you believe this?”</p>
 <p>To believe is to be persuaded that Isa al-Masih is who he says he is, and to trust his promise. If you believe him, you have eternal life <strong>now</strong>. It is not a reward you earn. It is a gift he gives, and he does not take it back:</p>
 <div class="verse-block isa-verse"><p><em>and I give eternal life to them, and they will never perish; and no one will snatch them out of My hand.</em></p>
-<p class="isa-cite">— John 10:28 (NASB95)</p></div>
+<p class="isa-cite">— John 10:28 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>وَأَنَا أُعْطِيهَا حَيَاةً أَبَدِيَّةً، وَلَنْ تَهْلِكَ إِلَى ٱلْأَبَدِ، وَلَا يَخْطَفُهَا أَحَدٌ مِنْ يَدِي.</p>
+<p class="isa-ar-cite">— يوحنا ١٠: ٢٨ (ترجمة فان دايك)</p>
+<p class="isa-ar-more"><a href="injil-yuhanna/#c10">اقرأ الأصحاح كاملًا</a></p>
+<p class="isa-ar-more-en" lang="en" dir="ltr"><a href="injil-yuhanna/#c10">Read the whole chapter in Arabic &rarr;</a></p>
+</div>
+</details></div>
 <p>If you now believe, you may tell God so in your own words. For example: <strong>“God, I believe that Isa al-Masih died for my sins and rose again. I trust his promise of eternal life. Thank you for this gift.”</strong> The words are not magic; God looks at the heart. What matters is that you believe him.</p>
 </div>
 <div class="verse-block isa-verse">
 <p class="isa-verse-label">You can know</p>
 <p><em>These things I have written to you who believe in the name of the Son of God, so that you may know that you have eternal life.</em></p>
 <p class="isa-cite">— 1 John 5:13 (NASB95)</p>
+<details class="isa-ar"><summary><span class="ar" lang="ar">اقرأ بالعربية</span> &middot; Read in Arabic</summary>
+<div class="isa-ar-text" lang="ar" dir="rtl">
+<p>كَتَبْتُ هَذَا إِلَيْكُمْ، أَنْتُمُ ٱلْمُؤْمِنِينَ بِٱسْمِ ٱبْنِ ٱللهِ، لِكَيْ تَعْلَمُوا أَنَّ لَكُمْ حَيَاةً أَبَدِيَّةً، وَلِكَيْ تُؤْمِنُوا بِٱسْمِ ٱبْنِ ٱللهِ.</p>
+<p class="isa-ar-cite">— يوحنا الأولى ٥: ١٣ (ترجمة فان دايك)</p>
+</div>
+</details>
 </div>
 <h3>What comes next?</h3>
 <ul>
-<li><p><strong>Read the Injil.</strong> Begin with the Gospel of John. It was written “so that you may believe” (John 20:31).</p></li>
+<li><p><strong>Read the Injil.</strong> Begin with the Gospel of John. It was written “so that you may believe” (John 20:31). You can <a href="injil-yuhanna/">read the whole Gospel of John in Arabic</a> (<span lang="ar">إنجيل يوحنا</span>) here on this site.</p></li>
 <li><p><strong>Talk with God.</strong> You can speak to Him anytime, in your own words, through Isa.</p></li>
 <li><p><strong>Find other believers.</strong> Isa calls those who have eternal life to follow him and learn from him. Others can help you grow.</p></li>
 <li><p><strong>Ask your questions.</strong> See <a href="#talk-safely">Talk With Someone Safely</a> below for safe ways to talk with someone.</p></li>
