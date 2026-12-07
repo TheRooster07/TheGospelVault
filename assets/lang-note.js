@@ -5,7 +5,7 @@
   try {
     var LANGS = [
       ['es', 'Español'], ['fr', 'Français'], ['pt', 'Português'], ['de', 'Deutsch'],
-      ['ar', 'العربية'], ['fa', 'فارسی'], ['ja', '日本語'], ['zh-CN', '中文'],
+      ['ar', 'العربية'], ['fa', 'فارسی'], ['fa-AF', 'دری (Dari)'], ['ja', '日本語'], ['zh-CN', '中文'],
       ['ko', '한국어'], ['ru', 'Русский']
     ];
     var MORE = [
