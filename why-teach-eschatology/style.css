@@ -236,3 +236,9 @@ a.card:hover h3 { color: var(--color-gold-light); }
 .commentary-body p.further .label { display: block; color: var(--color-gold); text-transform: uppercase; letter-spacing: .1em; font-size: .7rem; font-weight: 600; margin-bottom: 4px; }
 .commentary-body .study-table td strong { color: var(--color-cream); }
 .endnotes .en-title { font-size: 1.4rem; color: var(--color-gold-light); margin: 40px 0 16px; border-top: 1px solid var(--color-border); padding-top: 28px; }
+
+/* Reading path box */
+.app-card.reading-path p { font-style: normal; margin: 0 0 10px; }
+.app-card.reading-path ol { margin: 6px 0 12px 22px; padding: 0; color: var(--color-cream); }
+.app-card.reading-path li { margin: 4px 0; }
+.app-card.reading-path a { color: var(--color-gold-light); }
